@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data & Logs
+data/raw/*
+!data/raw/.gitkeep
+airflow/logs/*
+!airflow/logs/.gitkeep
+
+# dbt artifacts
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+
+# macOS
+.DS_Store
